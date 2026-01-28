@@ -1,0 +1,45 @@
+{
+  "name": "room-allocation-engine",
+  "version": "1.0.0",
+  "description": "Core room allocation engine for hotel PMS and booking systems",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "hotel",
+    "pms",
+    "room-allocation",
+    "booking-engine",
+    "hospitality",
+    "availability",
+    "typescript"
+  ],
+  "homepage": "https://github.com/mayankmishra7296/room-allocation-engine",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mayankmishra7296/room-allocation-engine"
+  },
+  "bugs": {
+    "url": "https://github.com/mayankmishra7296/room-allocation-engine/issues"
+  },
+  "author": "Mayank Mishra",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

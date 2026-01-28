@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    // ESM configuration with NodeNext for Node.js compatibility
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "target": "esnext",
+    
+    // Output configuration
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+
+    // Strict type checking
+    "strict": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
